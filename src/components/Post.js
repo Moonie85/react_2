@@ -1,3 +1,4 @@
+import './Post.css';
 import React from 'react';
 
 class Post extends React.Component {
@@ -8,7 +9,8 @@ class Post extends React.Component {
                         <legend style={{fontWeight:"bold"}} >
                             { this.props.name }
                         </legend>
-                        <p>{ this.props.description} </p>
+                <p>{this.props.description} </p>
+                <button onClick={() => this.props.removePost(this.props.id)}>Remove</button>
                     </fieldset>
                 )
     }
